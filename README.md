@@ -40,7 +40,7 @@ specified as follows in a JSON config file:
 ```json
 {
   "hooks": [
-    "/home/janie/.local/bin/update_git_repos.sh"
+    "/home/steve/.local/bin/update_git_repos.sh"
   ]
 }
 ```
